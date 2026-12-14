@@ -104,7 +104,7 @@
     }
   },
   "devDependencies": {
-    "@qa-guru/allure-notifications": "6.2.2",
+    "@qa-guru/allure-notifications": "6.3.5",
     "allure": "3.14.3",
     "allure-js-commons": "3.10.2",
     "allure-node-test": "3.10.2",
